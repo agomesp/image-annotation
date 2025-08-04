@@ -1,0 +1,8 @@
+.image-queue {
+    width: 100%;
+    max-width: 1400px;
+    margin: 20px auto 0;
+    background-color: #f0f0f0;
+    padding: 20px;
+    box-sizing: border-box;
+}
